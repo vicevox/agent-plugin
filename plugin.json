@@ -21,13 +21,6 @@
     "mcp"
   ],
   "extensions": {
-    "com.nousresearch.hermes": {
-      "servers": {
-        "vicevox": {
-          "trust": "untrusted"
-        }
-      }
-    },
     "com.openai": {
       "interface": {
         "displayName": "ViceVox",

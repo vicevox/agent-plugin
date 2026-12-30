@@ -76,11 +76,9 @@ On the first call ViceVox opens in your browser. `/mcp auth vicevox` signs in ag
 ### Hermes Agent
 
 ```sh
-hermes plugins install vicevox/agent-plugin
-hermes mcp login vicevox
+hermes plugins install vicevox/agent-plugin/hermes
+hermes mcp add vicevox --url https://mcp.vicevox.com/mcp --auth oauth
 ```
-
-The plugin marks the server as untrusted, so Hermes asks you before each tool call.
 
 ### ChatGPT
 
